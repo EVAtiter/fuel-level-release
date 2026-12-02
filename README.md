@@ -110,6 +110,9 @@ https://apps.apple.com/app/fuel-level/id6786531692
 - **Pin to Wallpaper**: pins the gauges to the desktop wallpaper (clicks pass
   through to the window underneath)
 - **Lighting**: auto / Day / Night
+- **Menu**: click the menu bar icon to choose which gauges to show and how they
+  look. "About Fuel Level Plus" and "Quit Fuel Level Plus" are in the menu that appears
+  when you right-click (or Control-click) the icon
 - Japanese / English UI
 - The app never communicates over the network
 
